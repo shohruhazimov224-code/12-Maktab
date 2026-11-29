@@ -520,7 +520,7 @@ a {
   border: 2px solid rgba(255, 255, 255, 0.08);
   padding: 10px;
   background-color: #141B34;
-  width: 220px;
+  width: 260px;
   border-radius: 10px;
 }
 
@@ -1499,5 +1499,63 @@ a {
   .numbers__folder {
     grid-template-columns: repeat(3, 1fr);
     gap: 24px;
+  }
+}
+.subjects__section {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.subjects {
+  padding: 10px;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.subjects__list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.subjects__item {
+  text-align: center;
+  background-color: #141B34;
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  padding: 40px;
+  border-radius: 10px;
+  height: 330px;
+  width: 250px;
+}
+
+.subjects__img {
+  border-radius: 48%;
+}
+
+.subjects__year {
+  border: 2px solid #E8B93C;
+  background-color: #ffc107;
+  color: #0B1020;
+  padding: 6px 18px;
+  border-radius: 999px;
+}
+
+@media (max-width: 576px) {
+  .subjects__list {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 0 auto;
+  }
+}
+@media (max-width: 868px) {
+  .subjects__list {
+    flex-wrap: wrap;
+    gap: 30px;
   }
 }/*# sourceMappingURL=main.css.map */
