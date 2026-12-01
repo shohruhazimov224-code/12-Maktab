@@ -1529,7 +1529,7 @@ a {
   border: 2px solid rgba(255, 255, 255, 0.08);
   padding: 40px;
   border-radius: 10px;
-  height: 330px;
+  height: 350px;
   width: 250px;
 }
 
@@ -1543,6 +1543,14 @@ a {
   color: #0B1020;
   padding: 6px 18px;
   border-radius: 999px;
+}
+
+.subjects__heading {
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  padding: 10px;
+  background-color: #141B34;
+  width: 235px;
+  border-radius: 10px;
 }
 
 @media (max-width: 576px) {
