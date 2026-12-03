@@ -1566,4 +1566,44 @@ a {
     flex-wrap: wrap;
     gap: 30px;
   }
+}
+.info__section__new {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.info__new {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.info__text__new {
+  letter-spacing: 0.06em;
+  line-height: 1.6;
+  text-align: center;
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  background-color: #141B34;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.info__text__new p {
+  margin: 0 0 14px;
+}
+
+.info__text__new p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 576px) {
+  .info__new {
+    padding: 0;
+  }
+  .info__text__new {
+    padding: 16px;
+    letter-spacing: 0.02em;
+    text-align: left;
+  }
 }/*# sourceMappingURL=main.css.map */
